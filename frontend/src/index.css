@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: linear-gradient(135deg, #18181b 0%, #23272f 100%);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Card and modal enhancements */
+.card {
+  background: #23272f;
+  color: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+  padding: 1.5rem;
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: scale(1.03);
+}
+
+.modal {
+  background: #18181b;
+  color: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  padding: 2rem;
+}
+
+footer {
+  margin-top: auto;
+  background: #18181b;
+  color: #fff;
+}
+
+/* Navbar enhancements */
+nav {
+  background: #23272f;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Button enhancements */
+.btn-primary {
+  background: #18181b;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  transition: background 0.2s;
+}
+.btn-primary:hover {
+  background: #23272f;
+}
+.btn-secondary {
+  background: #23272f;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.5rem;
+  transition: background 0.2s;
+}
+.btn-secondary:hover {
+  background: #18181b;
+}

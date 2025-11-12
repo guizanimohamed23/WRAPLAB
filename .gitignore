@@ -1,0 +1,19 @@
+node_modules/
+npm-debug.log*
+.DS_Store
+# Environment
+*.env
+
+# Logs
+logs/
+*.log
+
+# Backend uploads and local files
+backend/uploads/
+
+# Frontend build
+frontend/build/
+
+# IDE
+.vscode/
+Thumbs.db
